@@ -205,13 +205,22 @@
 
     .hero-image{
       width:100%;
-      height:80vh;
+      height:auto;
+      aspect-ratio:3 / 2;
 
       object-fit:contain;
+      background:#f7f6f3;
 
       margin-top:5rem;
 
       border-radius:32px;
+    }
+
+    .photo-note{
+      margin-top:1rem;
+      font-size:0.75rem;
+      line-height:1.6;
+      color:rgba(255,255,255,0.5);
     }
 
     /* =========================
@@ -273,7 +282,7 @@
 
       object-fit:contain;
 
-      background:#111;
+      background:#f7f6f3;
     }
 
     .large-image{
@@ -509,9 +518,11 @@
 
     <img
       class="hero-image"
-      src="bag/bag1.png"
-      alt=""
+      src="bag/bag1-studio.webp"
+      alt="Front view of the black expandable carrying bag with an open top and adjustable webbing straps"
+      width="1536" height="1024" fetchpriority="high"
     >
+    <p class="photo-note">Prototype photographs digitally retouched for presentation.</p>
 
   </section>
 
@@ -551,20 +562,23 @@
 
     <img
       class="large-image"
-      src="bag/bag2.png"
-      alt=""
+      src="bag/bag2-studio.webp"
+      alt="Closed narrow side view with the folded top flap, side gusset and shoulder strap"
+      width="1536" height="1024" loading="lazy" decoding="async"
     >
 
     <img
       class="small-image"
-      src="bag/bag3.png"
-      alt=""
+      src="bag/bag3-studio.webp"
+      alt="Open three-quarter view highlighting the side gusset, metal loops and black webbing straps"
+      width="1024" height="1536" loading="lazy" decoding="async"
     >
 
     <img
       class="small-image"
-      src="bag/bag1.png"
-      alt=""
+      src="bag/bag1-studio.webp"
+      alt="Front panel detail showing the bag's pebbled black material and two adjustable straps"
+      width="1536" height="1024" loading="lazy" decoding="async"
     >
 
   </section>
