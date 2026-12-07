@@ -49,3 +49,11 @@
     sections.forEach(section => observer.observe(section));
   }
 })();
+
+// A shared case study can be entered from either discipline.
+if (new URLSearchParams(location.search).get('from') === 'ux-ui') {
+  document.querySelectorAll('a[href="index.html#dat-project"]').forEach(link => {
+    link.href = 'ux-ui.html#dat-app-project';
+    link.textContent = 'Back to UX/UI Design';
+  });
+}
