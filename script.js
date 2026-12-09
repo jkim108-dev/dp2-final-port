@@ -18,7 +18,8 @@ const observer = new IntersectionObserver((entries) => {
   });
 
 }, {
-  threshold:0.15
+  threshold:0.05,
+  rootMargin:"0px 0px 64px 0px"
 });
 
 cards.forEach((card) => {
@@ -26,7 +27,7 @@ cards.forEach((card) => {
   card.style.opacity = "0";
   card.style.transform = "translateY(60px)";
   card.style.transition =
-  "1.2s cubic-bezier(.16,1,.3,1)";
+  "0.65s cubic-bezier(.16,1,.3,1)";
 
   observer.observe(card);
 
