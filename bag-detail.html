@@ -474,6 +474,7 @@
   </style>
 
 <link rel="stylesheet" href="portfolio-refinement.css?v=20261209-refinement">
+<link rel="stylesheet" href="bag-research.css?v=20261211-survey">
 </head>
 
 <body class="portfolio-detail">
@@ -522,34 +523,45 @@
 
   </section>
 
-  <!-- OVERVIEW -->
-
-  <section class="content-section">
-
-    <div class="content-grid">
-
-      <div class="section-small-title">
-        Overview
-      </div>
-
-      <div class="section-text">
-
-        This project began with observing
-        the inconvenience users face
-        when carrying different bags
-        for work, exercise, and daily life.
-
-        <br><br>
-
-        The design focuses on creating
-        a modular structure that allows users
-        to adapt the bag configuration
-        depending on context and activity.
-
-      </div>
-
+  <!-- RESEARCH: anonymized aggregate findings from the original survey -->
+  <section class="bag-research" id="research" aria-labelledby="research-heading">
+    <header class="research-heading">
+      <p class="research-eyebrow">COMMUTING RESEARCH · 18 RESPONSES</p>
+      <h2 id="research-heading">One day.<br>Changing needs.</h2>
+      <p>A commute, a workday, and plans afterward can ask different things of the same bag. An exploratory survey looked at what people carry, how they travel, and where their bags get in the way.</p>
+    </header>
+    <div class="research-evidence">
+      <article class="research-stat" aria-labelledby="capacity-heading">
+        <p class="research-eyebrow">CAPACITY MISMATCH</p>
+        <h3 id="capacity-heading"><span class="research-number">61.1<span>%</span></span> had carried a bag larger than its contents.</h3>
+        <p class="research-count">11 of 18 respondents · Yes</p>
+        <div class="capacity-track" role="img" aria-label="11 of 18 respondents answered yes, 61.1 percent; 7 answered no, 38.9 percent."><span></span></div>
+        <div class="capacity-key"><span>Yes · 11</span><span>No · 7</span></div>
+        <p>Reasons included limited bag options, keeping room for later purchases, and choosing a bag for its appearance.</p>
+        <blockquote>“In case I bought something”<cite>Anonymous survey response</cite></blockquote>
+      </article>
+      <figure class="commute-chart" aria-labelledby="commute-title">
+        <figcaption id="commute-title"><span class="research-eyebrow">COMMUTING CONTEXT</span><strong>How respondents travel to work</strong><span class="chart-subtitle">18 responses · Count and share of respondents</span></figcaption>
+        <div class="transit-bars" role="list" aria-label="Reported commuting modes">
+          <div class="transit-row" role="listitem"><span class="transit-label">Subway</span><div class="transit-track"><span style="width:50%"></span></div><span class="transit-value">9 <small>50%</small></span></div>
+          <div class="transit-row" role="listitem"><span class="transit-label">Taxi / Uber</span><div class="transit-track"><span style="width:27.7778%"></span></div><span class="transit-value">5 <small>27.8%</small></span></div>
+          <div class="transit-row" role="listitem"><span class="transit-label">Bus</span><div class="transit-track"><span style="width:16.6667%"></span></div><span class="transit-value">3 <small>16.7%</small></span></div>
+          <div class="transit-row" role="listitem"><span class="transit-label">Train</span><div class="transit-track"><span style="width:5.5556%"></span></div><span class="transit-value">1 <small>5.6%</small></span></div>
+        </div>
+        <p>Open-ended answers described crowded vehicles, discomfort while sitting, and difficulty reaching small items inside a backpack.</p>
+      </figure>
     </div>
-
+    <div class="research-takeaways" aria-labelledby="takeaways-heading">
+      <p class="research-eyebrow">FROM RESPONSES TO DESIGN DIRECTION</p>
+      <h3 id="takeaways-heading">Carry what the day needs.</h3>
+      <div class="insight-grid">
+        <article class="insight-card"><span class="insight-number">01 / Capacity</span><h4>Room when it matters.</h4><p>Some respondents kept extra space for purchases or clothing, even when carrying very little.</p><p class="design-response"><span>Design response</span>An expandable body that can accommodate a changing load.</p></article>
+        <article class="insight-card"><span class="insight-number">02 / Movement</span><h4>Consider the crowded commute.</h4><p>Responses described bags taking up space, bumping into other passengers, and being awkward to sit with.</p><p class="design-response"><span>Design response</span>A compact configuration and adjustable carrying straps to explore different ways of holding the bag.</p></article>
+        <article class="insight-card"><span class="insight-number">03 / After work</span><h4>Keep the laptop. Change the plan.</h4><p>After-work answers raised concerns about bulky bags, outfit compatibility, and protecting belongings.</p><p class="design-response"><span>Design response</span>A briefcase-to-duffel concept that connects work essentials with room for later activities.</p></article>
+      </div>
+    </div>
+    <figure class="research-quote"><blockquote>“I want to carry a bag I can wear after work that looks nice but isn’t too big and bulky but still fits my laptop”</blockquote><figcaption>Anonymous survey response · After-work activities</figcaption></figure>
+    <p class="research-method">Source: <em>Commuting research</em>, Google Forms. 18 total responses; the after-work question received 16. Qualitative themes are grouped from the original written answers. This small exploratory survey informs the design direction; it does not establish representative demand or validate prototype performance.</p>
   </section>
 
   <!-- GALLERY -->
@@ -600,9 +612,7 @@
         </div>
 
         <div class="process-description">
-          Investigated user behavior
-          and carrying habits across
-          work and lifestyle environments.
+          Surveyed 18 people about commuting, daily belongings, bag capacity, and activities after work.
         </div>
 
       </div>
@@ -691,3 +701,4 @@
 </body>
 
 </html>
+

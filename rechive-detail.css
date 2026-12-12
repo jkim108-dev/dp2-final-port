@@ -65,3 +65,16 @@
   .keepsake-statement { margin-bottom: 0; }
   .print-workflow .keepsake-photo { margin-top: 18px; }
 }
+
+
+/* A visual connection between collecting photographs and collecting critique. */
+.memory-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:34px;align-items:start}
+.memory-pair .keepsake-photo{margin:0}
+.memory-pair .keepsake-photo img{aspect-ratio:3/2;object-fit:contain;background:#e7e1d8;border-radius:14px}
+.memory-pair .keepsake-photo:first-child img{object-fit:cover}
+.memory-step{display:block;color:#eee;font-size:14px;line-height:1.5;margin:0 0 7px}
+.image-credit{display:block;margin-top:8px;font-size:11px;color:#a6a6a6;line-height:1.6}
+.keepsake-copy p:first-child{margin-top:0}
+.keepsake-reflection{padding-top:26px;border-top:1px solid #303030;margin-top:38px}
+.keepsake-reflection>p{margin-top:0}
+@media(max-width:700px){.memory-pair{grid-template-columns:1fr;gap:30px}.keepsake-reflection{padding-top:28px}.memory-pair .keepsake-photo figcaption{font-size:13px}}
