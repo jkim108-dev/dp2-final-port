@@ -131,7 +131,7 @@ footer{border-bottom:0;border-top:1px solid var(--line);margin-bottom:1.5rem}
   <button data-start="23.04" style="--tint:#ba82f6"><span>00:23</span>Filter</button>
   <button data-start="26.88"><span>00:27</span>Reverb</button>
  </div>
- <p id="controls">The front touch point pauses and resumes playback. The rear one adds reverb, letting each note linger.</p>
+ <p id="controls">With the LEDs facing you, press the upper left corner to play or pause. Press the lower right corner to turn reverb on or off.</p>
 </section>
 <section id="gallery" aria-labelledby="gallery-title">
  <div class="heading"><div><span class="label">Product views</span><h2 id="gallery-title">The finished prototype</h2></div></div>
@@ -199,7 +199,7 @@ const [prevPage, nextPage] = guide.querySelectorAll('.guide-pager button');
 const preview = guide.querySelector('img');
 const descriptions = [
   preview.alt,
-  'Press the front right corner to play or pause and the rear left for reverb. The three curves in between control bass, volume and filter.',
+  'From top to bottom: 1. Play or pause at the upper left. 2. Bass. 3. Volume. 4. Filter. 5. Reverb at the lower right.',
   'Orange LEDs indicate volume. Blue and violet lights spread left for a cut and right for a boost in bass and filter.',
   'An exploded view shows conductive TômTex above three copper arcs, two pressure sensors and a walnut base.',
   'The rear panel has an LED cable connector and a USB-C port. A sketch shows the proposed wall mount.'
