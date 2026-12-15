@@ -24,7 +24,6 @@ h2{font-size:clamp(2.4rem,4.5vw,4.5rem)}
 h3{font-size:clamp(1.7rem,2.6vw,2.7rem)}
 p{color:var(--sub);text-wrap:pretty;max-width:54ch}
 img,video{display:block;width:100%;height:auto;border-radius:clamp(12px,1.6vw,26px);background:#171717}
-figcaption{color:#ababaf;font-size:.78rem;line-height:1.5;margin-top:.8rem}
 .intro{display:grid;grid-template-columns:36fr 58fr;gap:6%;padding:clamp(3rem,6.5vw,7rem) 0}
 .intro p{font-size:clamp(1rem,1.33vw,1.35rem);line-height:1.5;letter-spacing:-.015em}
 .intro .label{color:var(--warm)}
@@ -37,6 +36,7 @@ section+section{border-top:1px solid var(--line);padding:clamp(3rem,6vw,6rem) 0}
 .heading p{max-width:45ch;width:45%;font-size:clamp(1rem,1.22vw,1.18rem)}
 .label{display:block;margin-bottom:1.15rem}
 video{aspect-ratio:16/9;object-fit:contain;background:#000}
+.film-credit{margin-top:.75rem;color:var(--sub);font-size:.82rem}
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin:1.3rem 0}
 button{font:inherit;font-size:1rem;text-align:left;border:0;border-top:2px solid #333;background:none;padding:.95rem .1rem;cursor:pointer;transition:border-color .16s}
 button[aria-current=true],button:hover{border-color:var(--tint,#e7e4df)}
@@ -68,10 +68,22 @@ footer{border-bottom:0;border-top:1px solid var(--line);margin-bottom:1.5rem}
  .three a:last-child img{aspect-ratio:1/1;object-position:center 48%}
  .intro .label{font-size:.67rem}
 }
+.views{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.1vw,18px)}
+.views a{display:block;cursor:zoom-in}
+.views a:first-child{grid-area:1/1/3/3}
+.views img{height:100%;object-fit:cover;border-radius:clamp(8px,1vw,16px)}
+@media(max-width:760px){
+ .views{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .views a:first-child{grid-row:1}
+}
+@media(max-width:400px){
+ nav{gap:.65rem;font-size:.62rem;letter-spacing:.07em}
+ header>a{font-size:.78rem}
+}
 </style>
 </head>
 <body id="top">
-<header><a href="index.html#pado-project">← Product Design</a><nav aria-label="On this page"><a href="#film">Film</a><a href="#process">Process</a></nav></header>
+<header><a href="index.html#pado-project">← Product Design</a><nav aria-label="On this page"><a href="#film">Film</a><a href="#gallery">Gallery</a><a href="#process">Process</a></nav></header>
 <main>
 <section class="intro" aria-labelledby="title">
  <div>
@@ -80,12 +92,13 @@ footer{border-bottom:0;border-top:1px solid var(--line);margin-bottom:1.5rem}
   <p>pado takes its name from <strong lang="ko">파도</strong>, the Korean word for “wave.” The rise and fall of the black TômTex surface echoes a sound wave, giving your fingers a path to follow as you shape the music.</p>
   <a class="watch" href="#film">Watch the film <span>00:35</span></a>
  </div>
- <figure><img src="pado-studio.webp" alt="Black rippled TômTex set into walnut, with two blue lights glowing on the front" width="1536" height="1024" fetchpriority="high"><figcaption>AI-retouched prototype photograph. Surface contours and wood grain vary slightly from the physical piece.</figcaption></figure>
+ <figure><img src="pado-studio.webp" alt="Black rippled TômTex set into walnut, with two blue lights glowing on the front" width="1536" height="1024" fetchpriority="high"></figure>
 </section>
 <section id="film" aria-labelledby="film-title">
  <div class="heading"><div><span class="label">Interaction · 3D concept film</span><h2 id="film-title">Sound, shaped by touch.</h2></div>
  <p>Turn on sound to hear each change. Eight LEDs track volume from the left. For bass and filter, the lights spread from the center to show a cut or boost.</p></div>
  <video controls playsinline preload="none" poster="pado-film.jpg" aria-label="Rendered demonstration of pado's five controls" aria-describedby="controls" width="1920" height="1080" src="pado.mp4"><a href="pado.mp4">Open the film</a></video>
+ <p class="film-credit">AI-generated video</p>
  <div class="steps" role="group" aria-label="Play a chapter">
   <button data-start="11.9"><span>00:12</span>Pause / Play</button>
   <button data-start="15.36" style="--tint:#ff9949"><span>00:15</span>Volume</button>
@@ -94,6 +107,18 @@ footer{border-bottom:0;border-top:1px solid var(--line);margin-bottom:1.5rem}
   <button data-start="26.88"><span>00:27</span>Reverb</button>
  </div>
  <p id="controls">The front touch point pauses and resumes playback. The rear one adds reverb, letting each note linger.</p>
+</section>
+<section id="gallery" aria-labelledby="gallery-title">
+ <div class="heading"><div><span class="label">Product views</span><h2 id="gallery-title">The finished prototype</h2></div></div>
+ <figure>
+  <div class="views">
+   <a href="pado-top.webp"><img loading="lazy" src="pado-top.webp" width="1536" height="1024" alt="Top view of the curved black TômTex surface framed in walnut"></a>
+   <a href="pado-lit.webp"><img loading="lazy" src="pado-lit.webp" width="1536" height="1024" alt="Two blue LEDs glowing at the center of the walnut front panel"></a>
+   <a href="pado-front.webp"><img loading="lazy" src="pado-front.webp" width="1536" height="1024" alt="Front view with the lights off, showing the wave profile above the eight LED openings"></a>
+   <a href="pado-side.webp"><img loading="lazy" src="pado-side.webp" width="1536" height="1024" alt="Side view showing the undulating edge of the molded sheet"></a>
+   <a href="pado-rear.webp"><img loading="lazy" src="pado-rear.webp" width="1536" height="1024" alt="Rear view of the walnut enclosure with two connection ports"></a>
+  </div>
+ </figure>
 </section>
 <section id="process" aria-labelledby="process-title">
  <span class="label">Prototyping</span><h2 id="process-title">Beneath the surface</h2>
