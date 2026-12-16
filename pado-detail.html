@@ -24,9 +24,13 @@ h2{font-size:clamp(2.4rem,4.5vw,4.5rem)}
 h3{font-size:clamp(1.7rem,2.6vw,2.7rem)}
 p{color:var(--sub);text-wrap:pretty;max-width:54ch}
 img,video{display:block;width:100%;height:auto;border-radius:clamp(12px,1.6vw,26px);background:#171717}
-.intro{display:grid;grid-template-columns:36fr 58fr;gap:6%;padding:clamp(3rem,6.5vw,7rem) 0}
+.intro{display:grid;grid-template-columns:36fr 58fr;gap:clamp(2rem,4vw,4rem) 6%;padding:clamp(3rem,6.5vw,7rem) 0}
 .intro p{font-size:clamp(1rem,1.33vw,1.35rem);line-height:1.5;letter-spacing:-.015em}
 .intro .label{color:var(--warm)}
+.credits{grid-column:1/-1;display:grid;grid-template-columns:36fr 58fr;column-gap:6%;row-gap:1.1rem;border-top:1px solid var(--line);padding-top:1.4rem;margin:0}
+.credits dt{color:var(--warm);font-weight:500;font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.45rem}
+.credits dd{margin:0;font-size:clamp(.94rem,1.14vw,1.08rem);max-width:64ch;text-wrap:pretty}
+@media(max-width:700px){.credits{grid-template-columns:1fr}}
 .intro strong{color:#fff;font-weight:500}
 .watch{display:inline-flex;align-items:center;gap:1rem;padding:.48rem 0;border-bottom:1px solid #999;margin-top:1.65rem}
 .watch span{font-size:.78rem;color:var(--sub);font-variant-numeric:tabular-nums}
@@ -118,6 +122,10 @@ footer{border-bottom:0;border-top:1px solid var(--line);margin-bottom:1.5rem}
   <a class="guide-link" href="#guide">User guide</a>
  </div>
  <figure><img src="pado-studio.webp" alt="Black rippled TômTex set into walnut, with two blue lights glowing on the front" width="1536" height="1024" fetchpriority="high"></figure>
+ <dl class="credits">
+  <div><dt>Team</dt><dd>Jay Kim &amp; David Na</dd></div>
+  <div><dt>My contribution</dt><dd>I designed the controller, modeled it in 3D, and built the physical prototype. I also designed and wired the circuit.</dd></div>
+ </dl>
 </section>
 <section id="film" aria-labelledby="film-title">
  <div class="heading"><div><span class="label">Interaction · 3D concept film</span><h2 id="film-title">Sound, shaped by touch.</h2></div>
@@ -157,7 +165,7 @@ footer{border-bottom:0;border-top:1px solid var(--line);margin-bottom:1.5rem}
  </div>
  <div class="study">
   <div><span class="num">02 / Electronics</span><h3>Connecting touch to light</h3>
-   <p>We wired the sensors to a breadboard and connected the LED strip on the workbench. Lifting the test panel exposed the leads running from each touch point to the circuit below.</p></div>
+   <p>I wired the sensors to a breadboard and connected the LED strip. With the test panel lifted, you can trace each wire from its touch point to the circuit below.</p></div>
   <div class="photos three">
    <a href="pado-board.webp"><img loading="lazy" src="pado-board.webp" width="1200" height="1600" alt="Jumper wires on a breadboard next to copper strips on a curved test panel"></a>
    <a href="pado-circuit.webp"><img loading="lazy" src="pado-circuit.webp" width="1200" height="1600" alt="Breadboard, connectors and LED strip on the workbench"></a>
