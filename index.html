@@ -22,6 +22,13 @@
 /* Keep retouched product photos whole within the shared 16:11 cards. */
 .retouched-slider{background:#f5f5f3}
 .retouched-slider .slider-image{object-fit:contain;transform:none}
+/* Both finishes share a silhouette. Fade silver over walnut to keep the edges solid. */
+#modulink-project .image-slider{display:block;background:#f5f5f3}
+#modulink-project .slider-image{inset:0;object-fit:contain;transform:none;padding:0 3%}
+#modulink-project .slider-image:first-child{opacity:1;filter:drop-shadow(0 8px 10px #17181914)}
+@media(prefers-reduced-motion:reduce){
+  #modulink-project .slider-image{transition:none}
+}
 </style>
 <meta name="description" content="Jay Kim — RISD Industrial Design. Explore product design, material experiments, physical prototypes, and digital experiences.">
 <link rel="stylesheet" href="portfolio-refinement.css?v=20261209-refinement">
@@ -88,8 +95,9 @@
   <img class="slider-image" width="1536" height="1024" src="projects/acoustic-final-retouched/dsc02775.webp" alt="Reverse face and layered edge of the finished cork acoustic panel" loading="lazy" decoding="async">
 </div><div class="project-content"><p class="project-kind">Material exploration · Team project · 2026</p><h3 class="project-title">Bio Acoustic Panel</h3><p class="project-description">A biomaterial panel combining patterned cork faces, a wood-shaving core, and a bio-based binder.</p><a href="acoustic-detail.html" class="view-button">View Detail</a></div></article>
 <article class="project-card" id="modulink-project" style="scroll-margin-top:110px">
-  <a class="image-slider" href="modulink-detail.html" aria-label="Explore Modulink" style="display:block;background:#f5f5f3">
-    <img class="slider-image active" src="modulink-studio.webp" alt="Walnut Modulink base with a macro pad, control dial, mini display and audio interface" width="2000" height="958" loading="lazy" decoding="async" style="object-fit:contain;transform:none;padding:0 3%;filter:drop-shadow(0 8px 10px #17181914)">
+  <a class="image-slider" href="modulink-detail.html" aria-label="Explore Modulink in Walnut and Glacier Silver">
+    <img class="slider-image active" src="modulink-studio.webp" alt="Walnut Modulink base with a macro pad, control dial, mini display and audio interface" width="2000" height="958" loading="lazy" decoding="async">
+    <img class="slider-image" src="modulink-studio-glacier.webp" alt="Glacier Silver Modulink base with a macro pad, control dial, mini display and audio interface" width="2000" height="958" loading="lazy" decoding="async">
   </a>
   <div class="project-content">
     <p class="project-kind">Product design · Independent concept · 2026</p>
