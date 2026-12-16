@@ -1,3 +1,27 @@
+// Align the visible edges of the two lines, excluding the font's side bearings.
+const heroName = document.querySelector('.hero-name');
+if (heroName) {
+  const pen = document.createElement('canvas').getContext('2d');
+  const [jay, kim] = heroName.children;
+  function alignName() {
+    const type = getComputedStyle(heroName);
+    pen.font = type.fontWeight + ' ' + type.fontSize + ' ' + type.fontFamily;
+    const first = pen.measureText(jay.textContent);
+    const last = pen.measureText(kim.textContent);
+    const width = m => m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+    if (!width(first) || !width(last)) return;
+    jay.style.marginLeft = first.actualBoundingBoxLeft + 'px';
+    kim.style.marginLeft = last.actualBoundingBoxLeft + 'px';
+    // Distribute the difference across the two gaps without stretching the letters.
+    jay.style.letterSpacing = (parseFloat(type.letterSpacing) + (width(last) - width(first)) / 2) + 'px';
+  }
+  if (pen) {
+    alignName();
+    document.fonts.ready.then(alignName);
+    new ResizeObserver(alignName).observe(heroName);
+  }
+}
+
 // =========================
 // PROJECT CARD ANIMATION
 // =========================

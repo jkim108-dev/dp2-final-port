@@ -199,6 +199,23 @@ a{
   fadeUp 1.2s cubic-bezier(.16,1,.3,1) forwards;
 }
 
+.hero-name{
+  font-family:Inter,Arial,sans-serif;
+  line-height:.96;
+  letter-spacing:-.04em;
+}
+
+.hero-name span{
+  display:block;
+  width:max-content;
+  margin-left:-.05em;
+}
+
+.hero-name span:first-child{
+  margin-left:-.016em;
+  letter-spacing:0;
+}
+
 .description{
 
   margin-top:2rem;
