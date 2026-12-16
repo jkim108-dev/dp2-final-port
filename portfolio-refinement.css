@@ -32,10 +32,6 @@
 .project-facts>div{min-width:0;border-top:1px solid #353535;padding-top:.85rem}
 .project-facts dt{margin:0;font-size:.875rem;line-height:1.5;letter-spacing:0;text-transform:none;font-weight:400;color:#a6a6a6}
 .project-facts dd{margin:.5rem 0 0;font-size:1rem;line-height:1.65;letter-spacing:0;font-weight:400;color:#ededed;overflow-wrap:anywhere}
-.project-facts .fact-role,.project-facts .fact-team{grid-column:1/-1}
-.project-facts .fact-role dd{max-width:80ch}
-.project-facts .fact-team{border-top:0;padding-top:0}
-.project-facts .fact-team dd{color:#bdbdbd;font-size:.9375rem}
 .portfolio-detail .hero-title{font-size:clamp(3rem,7vw,6.5rem)}
 .portfolio-detail .hero .project-facts{margin-bottom:3rem}
 .portfolio-detail .hero-copy .project-facts{margin-bottom:2rem}

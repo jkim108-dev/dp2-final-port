@@ -27,10 +27,6 @@ img,video{display:block;width:100%;height:auto;border-radius:clamp(12px,1.6vw,26
 .intro{display:grid;grid-template-columns:36fr 58fr;gap:clamp(2rem,4vw,4rem) 6%;padding:clamp(3rem,6.5vw,7rem) 0}
 .intro p{font-size:clamp(1rem,1.33vw,1.35rem);line-height:1.5;letter-spacing:-.015em}
 .intro .label{color:var(--warm)}
-.credits{grid-column:1/-1;display:grid;grid-template-columns:36fr 58fr;column-gap:6%;row-gap:1.1rem;border-top:1px solid var(--line);padding-top:1.4rem;margin:0}
-.credits dt{color:var(--warm);font-weight:500;font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.45rem}
-.credits dd{margin:0;font-size:clamp(.94rem,1.14vw,1.08rem);max-width:64ch;text-wrap:pretty}
-@media(max-width:700px){.credits{grid-template-columns:1fr}}
 .intro strong{color:#fff;font-weight:500}
 .watch{display:inline-flex;align-items:center;gap:1rem;padding:.48rem 0;border-bottom:1px solid #999;margin-top:1.65rem}
 .watch span{font-size:.78rem;color:var(--sub);font-variant-numeric:tabular-nums}
@@ -115,17 +111,13 @@ footer{border-bottom:0;border-top:1px solid var(--line);margin-bottom:1.5rem}
 <main>
 <section class="intro" aria-labelledby="title">
  <div>
-  <span class="label">Tactile sound controller · Team project · 2026</span>
+  <span class="label">Tactile sound controller · 2026</span>
   <h1 id="title">pado</h1>
   <p>pado takes its name from <strong lang="ko">파도</strong>, the Korean word for “wave.” The rise and fall of the black TômTex surface echoes a sound wave, giving your fingers a path to follow as you shape the music.</p>
   <a class="watch" href="#film">Watch the film <span>00:35</span></a>
   <a class="guide-link" href="#guide">User guide</a>
  </div>
  <figure><img src="pado-studio.webp" alt="Black rippled TômTex set into walnut, with two blue lights glowing on the front" width="1536" height="1024" fetchpriority="high"></figure>
- <dl class="credits">
-  <div><dt>Team</dt><dd>Jay Kim &amp; David Na</dd></div>
-  <div><dt>My contribution</dt><dd>I designed the controller, modeled it in 3D, and built the physical prototype. I also designed and wired the circuit.</dd></div>
- </dl>
 </section>
 <section id="film" aria-labelledby="film-title">
  <div class="heading"><div><span class="label">Interaction · 3D concept film</span><h2 id="film-title">Sound, shaped by touch.</h2></div>
